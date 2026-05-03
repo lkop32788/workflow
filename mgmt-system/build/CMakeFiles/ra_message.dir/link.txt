@@ -1,0 +1,2 @@
+/usr/bin/ar qc libra_message.a CMakeFiles/ra_message.dir/common/RAMessage.cc.o
+/usr/bin/ranlib libra_message.a

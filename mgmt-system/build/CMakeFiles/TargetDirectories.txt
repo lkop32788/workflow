@@ -1,0 +1,5 @@
+/home/runner/work/workflow/workflow/mgmt-system/build/CMakeFiles/ra_message.dir
+/home/runner/work/workflow/workflow/mgmt-system/build/CMakeFiles/ra-server.dir
+/home/runner/work/workflow/workflow/mgmt-system/build/CMakeFiles/ra-client.dir
+/home/runner/work/workflow/workflow/mgmt-system/build/CMakeFiles/edit_cache.dir
+/home/runner/work/workflow/workflow/mgmt-system/build/CMakeFiles/rebuild_cache.dir
